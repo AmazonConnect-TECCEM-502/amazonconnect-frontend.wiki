@@ -12,4 +12,7 @@ For the login page we consume two backend services (https://backtest.tecmex-conn
 
 ## Verification Code
 
+The code verification screen helps us ensure that users whose account was created are able to verify their account with the code that Amazon Cognito sent to their email.
+
+![image](https://user-images.githubusercontent.com/47044890/173694303-42e02615-5991-47b6-8a88-2cf47463c1cf.png)
 
