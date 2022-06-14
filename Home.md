@@ -16,3 +16,4 @@ The code verification screen helps us ensure that users whose account was create
 
 ![image](https://user-images.githubusercontent.com/47044890/173694303-42e02615-5991-47b6-8a88-2cf47463c1cf.png)
 
+For the code verification page we consume one backend service (https://backtest.tecmex-connect.link/auth/verify) which allows us to verify that the code typed by the user is correct
