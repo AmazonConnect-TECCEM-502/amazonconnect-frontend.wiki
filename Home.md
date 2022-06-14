@@ -2,7 +2,7 @@ Welcome to the amazonconnect-frontend wiki
 
 You can access our application through the following link: https://app.tecmex-connect.link/
 
-When entering our app, the first page we can see is the login screen, from which we can enter three account types, [[Agent|https://github.com/AmazonConnect-TECCEM-502/amazonconnect-frontend/wiki/Agent-Views]], [[Manager|https://github.com/AmazonConnect-TECCEM-502/amazonconnect-frontend/wiki/Manager-Views]] and [[Admin|https://github.com/AmazonConnect-TECCEM-502/amazonconnect-frontend/wiki/Admin-Views].
+When entering our app, the first page we can see is the login screen, from which we can enter three account types, [[Agent|https://github.com/AmazonConnect-TECCEM-502/amazonconnect-frontend/wiki/Agent-Views]], [[Manager|https://github.com/AmazonConnect-TECCEM-502/amazonconnect-frontend/wiki/Manager-Views]] and [[Admin|https://github.com/AmazonConnect-TECCEM-502/amazonconnect-frontend/wiki/Admin-Views]].
 
 ![image](https://user-images.githubusercontent.com/47044890/173613842-cd30bf63-ba2d-4fe3-9d0b-72cdcada80ba.png)
 
